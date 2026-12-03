@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fizyka III: testy z drgań i fal</title>
+<meta name="description" content="Testy abcd z wykładów Fizyka III (drgania i fale), FUW.">
+<style>
+:root{--bg:#f6f7f8;--card:#fff;--ink:#1b2228;--mut:#5d6973;--line:#d9dee2;--acc:#0b6477;--acc2:#e3f0f3;--ok:#1d7a46;--okb:#e4f4ea;--no:#b3332b;--nob:#fbe9e7}
+@media(prefers-color-scheme:dark){:root{--bg:#12171b;--card:#1b2227;--ink:#e6eaed;--mut:#9aa7b0;--line:#313b42;--acc:#6cc3d5;--acc2:#1d3238;--ok:#7bd3a0;--okb:#17301f;--no:#f0938b;--nob:#3a1e1c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 96px}h1{font-size:26px;line-height:1.2;margin:0 0 6px}h2{font-size:18px;margin:28px 0 10px}p{margin:0 0 12px}.mut{color:var(--mut)}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,label:focus-within{outline:2px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;text-align:left}.tile b{display:block}.tile span{color:var(--mut);font-size:14px}.tile:hover{border-color:var(--acc)}.tile:disabled{opacity:.5;cursor:default}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;margin-bottom:16px}
+.time{font-variant-numeric:tabular-nums;font-weight:600}.late{color:var(--no)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:0 0 14px}.q>p{font-weight:600}
+label{display:flex;gap:10px;align-items:baseline;padding:9px 10px;border-radius:6px;border:1px solid transparent;cursor:pointer}label:hover{background:var(--acc2)}
+label.good{background:var(--okb);border-color:var(--ok)}label.bad{background:var(--nob);border-color:var(--no)}.done label{cursor:default}
+input{accent-color:var(--acc);flex:none}.ex{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-size:16px}
+.pri{background:var(--acc);color:var(--bg);border:0;border-radius:8px;padding:11px 18px;font-weight:600}a{color:var(--acc)}a.sec{text-decoration:none}.sec{background:none;border:1px solid var(--line);border-radius:8px;padding:10px 16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;font-size:.92em;margin:0 2px}.fr>span:first-child{border-bottom:1px solid currentColor;padding:0 3px}.fr>span:last-child{padding:0 3px}
+.rt{border-top:1px solid currentColor;padding:1px 2px 0;display:inline-block;line-height:1.2}sub,sup{font-size:.72em;line-height:0}
+</style></head><body><main id="m"></main>
+<script>
+const Q=/*DATA*/,CORE=/*CORE*/,REPO="https://github.com/danyathecoder/fizyka-3-drgania-i-fale";
+const W=["","Drgania, wahadła, LC","Składanie drgań, Fourier","Tłumienie","Rezonans","Łańcuch mas, dyspersja","Fale na strunie i membranie","Dźwięk, Doppler","Granice ośrodków, fale na wodzie","Paczki falowe"];
+const K="f3-testy";let S={best:{},wrong:[]};try{S=Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const m=document.getElementById("m");let tick;
+function home(){clearInterval(tick);const tile=t=>{const b=S.best["t"+t];return `<button class="tile" data-t="${t}"><b>Test ${t+1}</b><span>${b==null?"jeszcze nie":"najlepszy: "+b+"/10"}</span></button>`};
+const r=n=>[...Array(n).keys()];
+m.innerHTML=`<h1>Fizyka III: testy z drgań i fal</h1><p>${Q.length} pytań abcd z wykładów 1–9. Jeden test to ok. 10 pytań i 30 minut, jak na kolokwium. Wyniki zapisują się tylko w Twojej przeglądarce.</p><p class="mut">To nieoficjalne materiały do nauki i mogą zawierać błędy.</p>
+<h2>Najważniejsze</h2><div class="grid">${r(CORE).map(tile).join("")}</div>
+<h2>Reszta materiału</h2><div class="grid">${r(Math.max(...Q.map(q=>q.t))+1-CORE).map(i=>tile(i+CORE)).join("")}</div>
+<h2>Błędy</h2><div class="grid"><button class="tile" id="w" ${S.wrong.length?"":"disabled"}><b>Powtórz błędy</b><span>${S.wrong.length} do poprawy</span></button></div>
+<h2>Jeden wykład</h2><div class="grid">${r(9).map(i=>`<button class="tile" data-l="${i+1}"><b>Wykład ${i+1}</b><span>${W[i+1]} (${Q.filter(q=>q.l==i+1).length})</span></button>`).join("")}</div>
+<h2>Pomóż ulepszyć testy</h2><p class="mut">Formularze są na GitHubie i wymagają tam konta. Zgłoszenia są publiczne.</p><div class="row"><a class="sec" href="${REPO}/issues/new?template=uwaga.yml">Co mogę poprawić?</a><a class="sec" href="${REPO}/issues/new?template=nowe-pytanie.yml">Zaproponuj pytanie</a></div>`;
+m.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>run(Q.filter(q=>q.t==b.dataset.t),"Test "+(+b.dataset.t+1),"t"+b.dataset.t,30));
+m.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>run(Q.filter(q=>q.l==b.dataset.l),"Wykład "+b.dataset.l,null,0));
+m.querySelector("#w").onclick=()=>run(Q.filter(q=>S.wrong.includes(q.i)),"Błędy",null,0);scrollTo(0,0)}
+function run(L,name,key,min){clearInterval(tick);const end=Date.now()+min*6e4;
+m.innerHTML=`<div class="bar"><b>${name}</b><span class="time" id="tm"></span><button class="sec" id="x">Wyjdź</button></div><div id="res"></div>`+L.map((q,n)=>`<section class="q" id="q${q.i}"><p>${n+1}. ${q.q}</p>${q.a.map((a,j)=>`<label><input type="radio" name="n${q.i}" value="${j}"><span>${"abcd"[j]}) ${a}</span></label>`).join("")}</section>`).join("")+`<div class="row"><button class="pri" id="go">Sprawdź</button></div><p class="mut" id="msg" role="status"></p>`;
+m.querySelector("#x").onclick=home;const tm=m.querySelector("#tm");
+if(min){const f=()=>{const s=Math.round((end-Date.now())/1e3),a=Math.abs(s);tm.textContent=(s<0?"po czasie ":"")+Math.floor(a/60)+":"+String(a%60).padStart(2,"0");tm.classList.toggle("late",s<0)};f();tick=setInterval(f,1e3)}
+let warned=false;m.querySelector("#go").onclick=()=>{const left=L.filter(q=>!m.querySelector(`[name="n${q.i}"]:checked`)).length;
+if(left&&!warned){warned=true;m.querySelector("#msg").textContent=`Bez odpowiedzi: ${left}. Zgadnij, bo nie ma punktów ujemnych. Kliknij jeszcze raz, żeby sprawdzić mimo to.`;return}
+clearInterval(tick);let sc=0;const by={};
+L.forEach(q=>{const el=m.querySelector("#q"+q.i),c=el.querySelector(":checked"),v=c?+c.value:-1,good=v===q.k;sc+=good;if(!good)by[q.l]=(by[q.l]||0)+1;
+S.wrong=S.wrong.filter(i=>i!==q.i);if(!good)S.wrong.push(q.i);el.classList.add("done");el.querySelectorAll("label").forEach((l,j)=>{l.firstChild.disabled=true;if(j===q.k)l.classList.add("good");else if(j===v)l.classList.add("bad")});
+el.insertAdjacentHTML("beforeend",`<div class="ex">${q.e} <span class="mut">Wykład ${q.l}, strona ${q.s} w PDF.</span> <a href="${REPO}/issues/new?template=uwaga.yml&pytanie=${encodeURIComponent(el.querySelector("p").textContent.replace(/^\d+\. /,"")+" ["+q.i+"]")}" target="_blank" rel="noopener">Zgłoś błąd</a></div>`)});
+if(key)S.best[key]=Math.max(S.best[key]||0,sc);save();
+const bad=Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([l,n])=>`wykład ${l} (${n})`).join(", ");
+m.querySelector("#res").innerHTML=`<h1>${sc}/${L.length}</h1><p>${bad?"Błędy: "+bad+". Przeczytaj tylko podane strony.":"Wszystko dobrze."}</p>`;m.querySelector("#msg").textContent="";
+const g=m.querySelector("#go");g.textContent="Lista testów";g.onclick=home;scrollTo(0,0)};scrollTo(0,0)}
+home();
+</script></body></html>

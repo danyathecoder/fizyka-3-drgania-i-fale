@@ -1,0 +1,343 @@
+# L4 11 *
+ω_0 to częstość własna, ω częstość drgań swobodnych tłumionych, Ω_r częstość rezonansu amplitudy. Prawdziwe jest:
++ Ω_r < ω < ω_0
+- ω < Ω_r < ω_0
+- Ω_r = ω < ω_0
+- ω_0 < ω < Ω_r
+! Ω_r² = ω_0² − 2β², a ω² = ω_0² − β².
+
+# L4 11
+Krzywa amplitudy A(Ω) nie ma maksimum dla Ω > 0, gdy:
++ β ≥ ω_0/√2
+- β ≥ ω_0
+- β ≥ ω_0/2
+- β ≥ √2·ω_0
+! Ω_r² = ω_0² − 2β² musi być dodatnie. Maksimum znika, zanim tłumienie stanie się krytyczne.
+
+# L4 9 *
+Siła F_0cos Ωt działa z Ω = ω_0, a tłumienie jest bardzo duże. Wychylenie w stanie ustalonym jest względem siły:
++ opóźnione o 90°, niezależnie od β
+- opóźnione o prawie 180°, bo β jest duże
+- zgodne w fazie, bo to rezonans
+- opóźnione o mniej niż 90°, bo β jest duże
+! tg Φ = −2βΩ/(ω_0² − Ω²) → ∞ dla Ω = ω_0 przy każdym β > 0.
+
+# L4 15 *
+Oscylator jest wymuszany z częstością Ω ≫ ω_0. Amplituda wychylenia w przybliżeniu:
++ F_0/(mΩ²), prawie w przeciwfazie do siły
+- F_0/α, w fazie z siłą
+- F_0/(bΩ), opóźniona o 90°
+- F_0/(mΩ²), w fazie z siłą
+! Dla dużych Ω decyduje bezwładność, sprężyna i opór prawie nie mają znaczenia.
+
+# L4 15
+Dla bardzo powolnego wymuszania (Ω → 0) amplituda wychylenia zależy od:
++ tylko F_0 i α
+- F_0, α i m
+- F_0, α i b
+- F_0, m i b
+! A → f_0/ω_0² = F_0/α, czyli zwykłe statyczne rozciągnięcie sprężyny.
+
+# L4 13 *
+Dla Ω = ω_0 w stanie ustalonym z siłą w fazie jest:
++ prędkość
+- wychylenie
+- przyspieszenie
+- żadna z tych wielkości
+! Wychylenie jest opóźnione o 90°, więc prędkość jest zgodna z siłą. Dlatego pobierana moc jest największa.
+
+# L4 17 *
+Układ jest wymuszany dokładnie z Ω = ω_0. Podwajamy współczynnik oporu b, F_0 bez zmian. Średnia moc pobierana:
++ zmaleje 2 razy
+- wzrośnie 2 razy
+- zmaleje 4 razy
+- nie zmieni się
+! P = F_0²/(4mβ) = F_0²/(2b). Opór jest większy, ale amplituda prędkości maleje 2 razy.
+
+# L4 18 *
+Oscylator ma ω_0 = 100 rad/s i dobroć 50. Szerokość połówkowa krzywej rezonansowej mocy wynosi:
++ 2 rad/s
+- 1 rad/s
+- 4 rad/s
+- 50 rad/s
+! Q ≈ ω_0/(2β), a szerokość połówkowa to 2β = ω_0/Q. Por. seria 3, zad. 10.
+
+# L4 6 *
+Nietłumiony oscylator startuje z równowagi bez prędkości i jest wymuszany dokładnie w rezonansie. Po dwukrotnie dłuższym czasie:
++ amplituda jest 2 razy większa, energia 4 razy
+- amplituda i energia są 2 razy większe
+- amplituda jest 4 razy większa, energia 16 razy
+- amplituda się ustaliła i jest taka sama
+! x = (F_0t/2mω_0)sin ω_0t. Amplituda rośnie liniowo. Tak rozwiązuje się serię 3, zad. 9.
+
+# L4 5
+Nietłumiony oscylator startuje ze spoczynku w równowadze, a Ω ≠ ω_0 jest bliskie ω_0. Największe wychylenie w dudnieniach wynosi około:
++ 2f_0/|ω_0² − Ω²|
+- f_0/|ω_0² − Ω²|
+- f_0/(2|ω_0² − Ω²|)
+- nieskończoność, bo nie ma tłumienia
+! x = f_0(cos Ωt − cos ω_0t)/(ω_0² − Ω²). Nawias może dojść do 2.
+
+# L4 11
+Drgania wymuszone z tłumieniem. Po czasie t ≫ 1/β od warunków początkowych zależy:
++ nic: ani amplituda, ani faza, ani częstość
+- tylko faza drgań
+- tylko amplituda drgań
+- amplituda i faza, ale nie częstość
+! Część zależna od x_0 i v_0 gaśnie jak e^{−βt}. Zostaje rozwiązanie szczególne.
+
+# L4 19 *
+Słabo tłumiony szeregowy RLC zasilany napięciem sinusoidalnym. Maksymalne napięcie na kondensatorze, oporniku i cewce występuje odpowiednio dla częstości:
++ mniejszej od ω_0, równej ω_0, większej od ω_0
+- większej od ω_0, równej ω_0, mniejszej od ω_0
+- równej ω_0 we wszystkich trzech przypadkach
+- mniejszej od ω_0 we wszystkich trzech przypadkach
+! U_R = RI jest maksymalne dla ω_0. U_C = I/(ΩC) przesuwa maksimum w dół, U_L = ΩLI w górę. Seria 2, zad. 5.
+
+# L4 19
+Szeregowy RLC: L = 0,1 H, C = 10 μF, R = 10 Ω, zasilanie o amplitudzie 5 V w rezonansie. Amplituda napięcia na kondensatorze:
++ 50 V
+- 5 V
+- 2,5 V
+- 500 V
+! ω_0 = 1000 rad/s, I = 0,5 A, U_C = I/(ω_0C) = 50 V. Napięcie rośnie Q = ω_0L/R = 10 razy.
+
+# L4 20
+Szeregowy RLC zasilany częstością mniejszą od rezonansowej. Prąd względem napięcia źródła:
++ wyprzedza, bo przeważa kondensator
+- opóźnia się, bo przeważa cewka
+- jest zgodny w fazie
+- wyprzedza, bo przeważa cewka
+! Z = R + i(ΩL − 1/(ΩC)). Dla małych Ω część urojona jest ujemna.
+
+# L4 25 *
+Dwa jednakowe wahadła sprzężone sprężyną α. Siła F_0cos Ωt działa na pierwsze, Ω² = g/l + α/m. Wtedy:
++ pierwsze spoczywa, drugie drga z amplitudą F_0/α
+- drugie spoczywa, pierwsze drga z amplitudą F_0/α
+- oba drgają z nieskończoną amplitudą
+- oba spoczywają, bo siły się znoszą
+! Sprężyna działa na pierwsze wahadło siłą dokładnie równą i przeciwną do wymuszającej. Drugiego drgania nie da się wytłumić.
+
+# L4 29
+W tym samym układzie (siła działa na pierwsze wahadło) |A_2/A_1| = 1 dla:
++ Ω równego jednej z częstości własnych
+- każdego Ω, bo wahadła są jednakowe
+- Ω² = (ω_1² + ω_2²)/2
+- Ω → 0
+! W drganiach własnych wahadła mają równe amplitudy. Dla Ω² = (ω_1² + ω_2²)/2 stosunek dąży do nieskończoności.
+
+# L4 31
+Elektryczny filtr dolnoprzepustowy ma U_{wyj}/U_{wej} = (1/LC)/(1/LC − Ω²). Sygnał jest osłabiany (|U_{wyj}| < |U_{wej}|), gdy:
++ Ω² > 2/(LC)
+- Ω² > 1/(LC)
+- Ω² < 1/(LC)
+- Ω² > 1/(2LC)
+! |1/(1 − x)| < 1 daje x > 2. Między 1/LC a 2/LC filtr wciąż wzmacnia.
+
+# L4 10
+x_s = A_{el}cos Ωt + A_{ab}sin Ωt, a siła to F_0cos Ωt. W rezonansie (Ω = ω_0):
++ A_{el} = 0, a A_{ab} jest różne od zera
+- A_{ab} = 0, a A_{el} jest różne od zera
+- A_{el} = A_{ab}
+- obie składowe są równe zeru
+! Składowa w fazie z siłą (A_{el}) nie pobiera średnio energii. Energię pobiera A_{ab}.
+
+# L4 16
+Oscylator bez tłumienia, Ω ≠ ω_0, ruch tylko z częstością Ω. Średnia moc siły wymuszającej wynosi:
++ zero
+- ½F_0AΩ
+- F_0²/(2mΩ)
+- F_0AΩ
+! P = −½F_0AΩ sin Φ, a bez tłumienia Φ = 0 lub −π. Nie ma strat, więc nie trzeba dostarczać energii.
+
+# L4 17
+W stanie ustalonym Ω = 2ω_0. Stosunek średniej energii kinetycznej do potencjalnej wynosi:
++ 4
+- 1
+- 1/4
+- 2
+! ⟨T⟩ = ¼mΩ²A², ⟨V⟩ = ¼mω_0²A². Równość jest tylko dla Ω = ω_0. Por. seria 2, zad. 12.
+
+# L5 3 *
+Nieskończony łańcuch mas m połączonych sprężynami α. Największa możliwa częstość drgań:
++ 2\s{α/m}
+- \s{α/m}
+- \s{2α/m}
+- nie ma ograniczenia
+! ω = 2√(α/m)|sin(ka/2)|. Każda masa ma wtedy sąsiadów w przeciwfazie, więc działa siła −4αψ.
+
+# L5 5 *
+Dla k = π/a w łańcuchu jednakowych mas:
++ v_g = 0, a sąsiednie masy drgają w przeciwfazie
+- v_f = 0, a sąsiednie masy drgają w fazie
+- v_g = v_f, jak dla fal akustycznych
+- v_g jest największa, bo ω jest największe
+! To maksimum ω(k), więc dω/dk = 0. Energia nie jest przenoszona, ale v_f = ω/k ≠ 0.
+
+# L5 5
+Stosunek prędkości fazowej dla k = π/a do prędkości dla fal bardzo długich wynosi:
++ 2/π
+- 0
+- 1/2
+- 1
+! v_f(π/a) = 2√(α/m)·a/π, a dla k → 0 v_f = a√(α/m).
+
+# L5 4
+W łańcuchu o odstępie a wybieramy k = 2π/a. Ruch mas odpowiada:
++ jednakowemu przesunięciu wszystkich mas, ω = 0
+- fali o długości a i największej częstości
+- drganiom sąsiadów w przeciwfazie
+- fali o częstości \s{2α/m}
+! sin(π) = 0. Masy widzą falę tylko w swoich położeniach, dlatego najkrótsza sensowna długość to 2a.
+
+# L5 5
+Masy w łańcuchu zastępujemy 4 razy większymi, sprężyny i odstęp a bez zmian. Prędkość fal bardzo długich:
++ zmaleje 2 razy
+- zmaleje 4 razy
+- wzrośnie 2 razy
+- nie zmieni się
+! v = a√(α/m).
+
+# L5 8 *
+Łańcuch z mas m i M na przemian (M > m). Przerwa w częstościach dla k = π/(2a) rozciąga się:
++ od \s{2α/M} do \s{2α/m}
+- od \s{2α/m} do \s{2α/M}
+- od 0 do \s{2α/M}
+- od \s{α/M} do \s{α/m}
+! Gałąź akustyczna kończy się na większej masie M, optyczna zaczyna się na mniejszej m.
+
+# L5 8
+Gałąź optyczna dla k = 0: sąsiednie atomy
++ drgają w przeciwfazie, a środek masy spoczywa
+- drgają w fazie z równymi amplitudami
+- spoczywają, bo ω = 0
+- drgają w przeciwfazie z równymi amplitudami mimo M ≠ m
+! ω² = 2α(1/m + 1/M). Amplitudy są odwrotnie proporcjonalne do mas.
+
+# L5 8
+W łańcuchu dwuatomowym M → m. Przerwa między gałęziami:
++ znika
+- staje się największa
+- nie zmienia się, bo zależy od α
+- przesuwa się do k = 0
+! √(2α/M) = √(2α/m). Wracamy do łańcucha jednakowych mas.
+
+# L5 5
+Relacja dyspersji łańcucha jednakowych mas (0 < k < π/a) opisuje dyspersję:
++ normalną, v_g < v_f
+- anomalną, v_g > v_f
+- zerową, v_g = v_f
+- normalną, v_g > v_f
+! ω(k) zakrzywia się w dół, więc styczna ma mniejsze nachylenie niż sieczna z zera.
+
+# L6 6
+Która funkcja nie jest rozwiązaniem równania falowego z prędkością v?
++ Ae^{−b(z² − v²t²)}
+- Ae^{−b(z − vt)²}
+- A sin(kz)cos(kvt)
+- A/(b(z + vt)² + 1)
+! Fala stojąca jest sumą fal biegnących, więc spełnia równanie. Pierwsza funkcja zależy od iloczynu (z − vt)(z + vt).
+
+# L6 12 *
+Napięcie struny wzrosło 2 razy, a jej masa na jednostkę długości zmalała 2 razy. Prędkość fali:
++ wzrosła 2 razy
+- wzrosła 4 razy
+- nie zmieniła się
+- wzrosła √2 razy
+! v = √(T/ρ) = √4.
+
+# L6 28
+Napięcie struny gitary zwiększono o 21%. Częstotliwość podstawowa wzrosła o:
++ 10%
+- 21%
+- 42%
+- 4,6%
+! f ~ √T, a √1,21 = 1,1.
+
+# L6 19 *
+Struna ma jeden koniec zamocowany, drugi swobodny. Druga częstość własna to:
++ 3 razy pierwsza
+- 2 razy pierwsza
+- 1,5 raza pierwsza
+- 4 razy pierwsza
+! Na długości L mieści się nieparzysta liczba ćwiartek fali, więc ω_n ~ 1, 3, 5, …
+
+# L6 21
+Impuls o wysokości A dobiega do swobodnego końca struny. Największe wychylenie tego końca:
++ 2A
+- A
+- 0
+- −A
+! Odbity impuls nie jest odwrócony i dodaje się do padającego. Na zamocowanym końcu wychylenie to zawsze 0.
+
+# L6 30
+Struna zamocowana na obu końcach drga w czwartej harmonicznej. Ile jest węzłów poza końcami i jaka jest długość fali?
++ 3 węzły, λ = L/2
+- 4 węzły, λ = L/2
+- 3 węzły, λ = L/4
+- 5 węzłów, λ = 2L/5
+! L = nλ/2, a węzłów wewnętrznych jest n − 1.
+
+# L6 7 *
+Fala Ψ_0sin(kz − ωt) biegnie po strunie. Stosunek największej prędkości elementu struny do prędkości fali:
++ kΨ_0
+- 1
+- ωΨ_0
+- Ψ_0/k
+! Element porusza się najszybciej z ωΨ_0, a fala z ω/k. To dwie różne prędkości.
+
+# L6 23
+Falę biegnącą można zapisać jako:
++ sumę dwóch fal stojących przesuniętych w przestrzeni i w czasie
+- jedną falę stojącą o podwójnej amplitudzie
+- sumę dwóch fal stojących o różnych częstościach
+- nie da się jej zapisać za pomocą fal stojących
+! cos(kz − ωt) = cos kz cos ωt + sin kz sin ωt.
+
+# L6 43 *
+Kwadratowa membrana zamocowana na brzegach. Stosunek częstości drugiej (od najniższej) do pierwszej:
++ √(5/2) ≈ 1,58
+- 2
+- √2 ≈ 1,41
+- 5/2
+! ω ~ √(m² + n²): dla (1,1) √2, dla (1,2) √5. Częstości membrany nie są wielokrotnościami podstawowej.
+
+# L6 43
+Na kwadratowej membranie tę samą częstość co drganie (5,5) ma:
++ (1,7)
+- (4,6)
+- (2,7)
+- (3,6)
+! 5² + 5² = 50 = 1² + 7². Degeneracja to nie tylko zamiana m z n.
+
+# L6 43
+Membrana prostokątna ma boki a = 2b, a drganie (m,n) ma m wzdłuż boku a. Tę samą częstość co (2,2) ma:
++ (4,1)
+- (1,4)
+- (1,2)
+- (3,1)
+! ω² ~ m² + 4n². Dla (2,2): 20, dla (4,1): 20. Zamiana m z n tu nie działa, bo a ≠ b.
+
+# L6 34
+Fala ma postać Ψ = A cos(10t − 3x − 4y) w jednostkach SI. Prędkość fazowa wynosi:
++ 2 m/s
+- 10/7 m/s
+- 3,3 m/s
+- 50 m/s
+! |k| = √(3² + 4²) = 5, v = ω/|k|. Składowych k się nie dodaje.
+
+# L6 48
+Drganie własne (3,4) prostokątnej membrany. Ile prostych linii węzłowych leży wewnątrz membrany?
++ 5
+- 7
+- 12
+- 6
+! (3 − 1) + (4 − 1) = 5. Brzegi nie są wewnątrz.
+
+# L6 32
+Strunę zamocowaną na obu końcach odciągnięto dokładnie w środku i puszczono. W widmie:
++ brak parzystych harmonicznych
+- brak nieparzystych harmonicznych
+- jest tylko częstość podstawowa
+- są wszystkie harmoniczne z równą amplitudą
+! Kształt jest symetryczny względem środka, a parzyste harmoniczne mają tam węzeł.

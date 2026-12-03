@@ -1,0 +1,343 @@
+# L7 9 *
+Ciśnienie gazu doskonałego podwojono w stałej temperaturze. Prędkość dźwięku:
++ nie zmieni się
+- wzrośnie √2 razy
+- wzrośnie 2 razy
+- zmaleje √2 razy
+! B = χp rośnie 2 razy, ale gęstość też. Zostaje v = √(χRT/M).
+
+# L7 5
+Prędkość dźwięku w cienkim pręcie ołowianym to ok. 1190 m/s, a w dużym bloku ołowiu 2160 m/s. Powód:
++ w pręcie decyduje moduł Younga, w bloku inny moduł
+- gęstość ołowiu w pręcie jest większa
+- w pręcie fala jest poprzeczna, a w bloku podłużna
+- w pręcie fala traci prędkość przez odbicia od ścian
+! Pręt może się swobodnie zwężać na boki, a materiał w bloku nie. B ≠ E.
+
+# L7 11
+Stosunek prędkości dźwięku w helu (M = 4) i argonie (M = 40) w tej samej temperaturze:
++ √10
+- 10
+- 1
+- 100
+! Oba gazy są jednoatomowe (to samo χ), więc v ~ 1/√M.
+
+# L7 22 *
+Jeden głośnik daje w danym punkcie 60 dB. Dwa takie same, niespójne głośniki dadzą:
++ 63 dB
+- 120 dB
+- 66 dB
+- 60 dB
+! Natężenie rośnie 2 razy, a 10·log2 ≈ 3 dB. Poziomów w dB się nie dodaje.
+
+# L7 25
+Odległość od punktowego źródła dźwięku wzrosła 10 razy. Poziom natężenia:
++ spadł o 20 dB
+- spadł o 10 dB
+- spadł 10 razy
+- spadł o 100 dB
+! I ~ 1/r², więc natężenie spada 100 razy, a 10·log(1/100) = −20 dB.
+
+# L7 24
+Poziom natężenia dźwięku wzrósł o 20 dB. Amplituda ciśnienia akustycznego wzrosła:
++ 10 razy
+- 100 razy
+- 20 razy
+- 2 razy
+! Natężenie wzrosło 100 razy, a I ~ (Δp)².
+
+# L7 29 *
+Źródło zbliża się do nieruchomego detektora z prędkością v/2 (v to prędkość dźwięku). Potem detektor zbliża się do nieruchomego źródła z v/2. Słyszane częstotliwości:
++ 2f_0, potem 1,5f_0
+- 1,5f_0, potem 2f_0
+- 1,5f_0 w obu przypadkach
+- 2f_0 w obu przypadkach
+! Źródło: f_0v/(v − v_S). Detektor: f_0(v + v_D)/v. Efekt zależy od tego, kto porusza się względem powietrza.
+
+# L7 31
+Radiowóz (300 Hz) odjeżdża z prędkością 45 m/s. Za nim w tym samym kierunku jedzie samochód 15 m/s. Dźwięk: 340 m/s. Słyszana częstotliwość:
++ 277 Hz
+- 253 Hz
+- 265 Hz
+- 331 Hz
+! f′ = 300·(340 + 15)/(340 + 45). Detektor jedzie w stronę źródła, więc plus w liczniku, a źródło ucieka, więc plus w mianowniku.
+
+# L7 32
+W chwili emisji dźwięku źródło porusza się prostopadle do kierunku do obserwatora, który stoi. Słyszy on częstotliwość:
++ f_0
+- większą od f_0
+- mniejszą od f_0
+- 0
+! W klasycznym wzorze jest v_S cos φ′, a cos 90° = 0.
+
+# L7 33 *
+Samolot leci z prędkością 2 razy większą od dźwięku. Kąt między osią a powierzchnią stożka Macha wynosi:
++ 30°
+- 60°
+- 45°
+- 26,6°
+! sin θ = v/v_S = 1/2. Wartość 26,6° to błędne użycie tangensa.
+
+# L7 34
+Samolot leci z prędkością 2 Ma na wysokości 5100 m (dźwięk: 340 m/s). Grom dotrze do obserwatora po przelocie nad jego głową po około:
++ 13 s
+- 15 s
+- 7,5 s
+- 26 s
+! t = h/(v_S·tg 30°) = 5100/(680·0,577). 15 s to czas samego lotu dźwięku z punktu nad głową.
+
+# L7 47 *
+Amplituda fali kolistej na powierzchni wody po 4-krotnym wzroście odległości od źródła zmaleje (bez strat):
++ 2 razy
+- 4 razy
+- 16 razy
+- √2 razy
+! Energia rozkłada się na obwód 2πr, więc A ~ 1/√r. Dla fali kulistej A ~ 1/r.
+
+# L7 15
+W biegnącej fali dźwiękowej w miejscu, gdzie wychylenie cząstek jest największe, zmiana ciśnienia jest:
++ równa zeru
+- największa dodatnia
+- największa ujemna
+- równa połowie maksymalnej
+! Δp = −B∂ψ/∂z, a w maksimum ψ pochodna znika.
+
+# L7 12
+Częstość fali na strunie podwojono, a amplitudę zmniejszono 2 razy. Średnia przenoszona moc:
++ nie zmieni się
+- wzrośnie 2 razy
+- wzrośnie 4 razy
+- zmaleje 4 razy
+! ⟨P⟩ = ½Zω²A²s zależy od iloczynu ωA.
+
+# L7 16
+W doświadczeniu Rüchardta (tłoczek na gazie) objętość naczynia zwiększono 4 razy. Okres drgań tłoczka:
++ wzrośnie 2 razy
+- zmaleje 2 razy
+- wzrośnie 4 razy
+- nie zmieni się
+! ω = √(γSg/V_0). Większa objętość to słabsza „sprężyna” z gazu.
+
+# L7 43
+Kołowa membrana. Stosunek częstości najniższego drgania z jedną średnicą węzłową do częstości podstawowej:
++ około 1,59
+- dokładnie 2
+- dokładnie 1,5
+- około 2,30
+! Zera funkcji Bessela: 3,832/2,405. Wartość 2,30 = 5,520/2,405 to drganie z okręgiem węzłowym.
+
+# L7 9
+Gdyby dźwięk w powietrzu był przemianą izotermiczną, a nie adiabatyczną, jego prędkość w 20°C wynosiłaby około:
++ 290 m/s
+- 344 m/s
+- 407 m/s
+- 246 m/s
+! B = p zamiast χp, więc v = 344/√1,4.
+
+# L7 27
+Detektor zbliża się do nieruchomego źródła dźwięku. W powietrzu długość fali:
++ nie zmienia się, a rośnie odbierana częstotliwość
+- maleje i dlatego rośnie odbierana częstotliwość
+- rośnie, a odbierana częstotliwość maleje
+- maleje, a odbierana częstotliwość się nie zmienia
+! Długość fali zmienia tylko ruch źródła: λ′ = (v − v_S)/f_0.
+
+# L8 4 *
+Fala przechodzi do ośrodka o impedancji Z_2 = 3Z_1. Współczynniki amplitudowe odbicia i transmisji:
++ r = −1/2, t = 1/2
+- r = 1/2, t = 1/2
+- r = −1/2, t = 3/2
+- r = −1/4, t = 3/4
+! r = (Z_1 − Z_2)/(Z_1 + Z_2), t = 2Z_1/(Z_1 + Z_2). 1/4 i 3/4 to wartości R i T.
+
+# L8 5 *
+Fala przechodzi do ośrodka o Z_2 = Z_1/3. Amplituda fali przechodzącej jest 1,5 raza większa od padającej. Ułamek energii, który przechodzi:
++ 3/4
+- 9/4
+- 1/2
+- to niemożliwe, narusza zachowanie energii
+! T = 4Z_1Z_2/(Z_1 + Z_2)² = 3/4. Natężenie to ½ZA²ω², więc mniejsze Z wyrównuje większą amplitudę.
+
+# L8 4
+Która równość zawsze zachodzi na granicy ośrodków?
++ 1 + r = t
+- r + t = 1
+- r² + t² = 1
+- R + t = 1
+! To ciągłość wychylenia: A + B = C. Zachowanie energii to R + T = 1, a T ≠ t².
+
+# L8 6
+Dwie struny o tym samym przekroju i napięciu, ρ_2 = 4ρ_1. Impuls biegnie z pierwszej do drugiej. Odbity impuls ma amplitudę:
++ A/3 i jest odwrócony
+- A/3 i nie jest odwrócony
+- 3A/5 i jest odwrócony
+- A/2 i jest odwrócony
+! Z ~ √ρ, więc Z_2 = 2Z_1 i r = −1/3. Wartość 3/5 wyjdzie, gdy użyje się ρ zamiast √ρ.
+
+# L8 5
+Falę puszczamy przez tę samą granicę w przeciwnym kierunku. Wtedy:
++ R się nie zmienia, a r zmienia znak
+- r się nie zmienia, a R zmienia znak
+- R i r pozostają takie same
+- R zamienia się z T
+! R = ((Z_1 − Z_2)/(Z_1 + Z_2))² jest symetryczne.
+
+# L8 1
+Po przejściu fali do innego ośrodka (ośrodki nieruchome) nie zmienia się jej:
++ częstość
+- długość
+- prędkość
+- liczba falowa
+! Punkt na granicy należy do obu ośrodków i drga z jedną częstością.
+
+# L8 5
+Natężeniowe współczynniki odbicia i transmisji są równe. Stosunek Z_2/Z_1 wynosi:
++ 3 + 2√2 lub 3 − 2√2
+- 1
+- 2 lub 1/2
+- 1 + √2 lub √2 − 1
+! R = 1/2 daje (Z_1 − Z_2)/(Z_1 + Z_2) = ±1/√2. Dla Z_2 = Z_1 nie ma odbicia.
+
+# L8 14 *
+Grawitacyjne fale na głębokiej wodzie. Długość fali wzrosła 4 razy. Prędkości fazowa i grupowa:
++ obie wzrosły 2 razy, a v_g = v_f/2
+- obie wzrosły 2 razy, a v_g = v_f
+- obie wzrosły 4 razy, a v_g = v_f/2
+- obie zmalały 2 razy, a v_g = 2v_f
+! ω² = gk, więc v_f = √(g/k) ~ √λ.
+
+# L8 28
+Tsunami o długości fali 200 km na oceanie o głębokości 4 km rozchodzi się z prędkością około:
++ 200 m/s
+- 560 m/s
+- 280 m/s
+- 100 m/s
+! λ ≫ h, więc to „płytka woda” i v = √(gh). Wartość 560 m/s daje wzór dla głębokiej wody.
+
+# L8 26
+Czysto kapilarne fale na głębokiej wodzie. W obrębie paczki grzbiety:
++ cofają się względem paczki, bo v_g = 1,5v_f
+- wyprzedzają paczkę, bo v_g = 0,5v_f
+- poruszają się razem z paczką
+- cofają się względem paczki, bo v_g = 0,5v_f
+! ω² = σk³/ρ daje v_g = (3/2)v_f. Dla fal grawitacyjnych jest odwrotnie.
+
+# L8 24 *
+Dla fal na głębokiej wodzie o długości 1,7 cm:
++ prędkość fazowa jest najmniejsza i równa grupowej
+- prędkość fazowa jest największa i równa grupowej
+- prędkość grupowa jest równa zeru
+- napięcie powierzchniowe można pominąć
+! Wkłady grawitacyjny i kapilarny są równe. Ponieważ v_g = v_f − λdv_f/dλ, w minimum v_f zachodzi v_g = v_f.
+
+# L8 19
+Na głębokiej wodzie na głębokości równej λ/2 promień orbit cząstek w porównaniu z powierzchnią wynosi około:
++ 4%
+- 50%
+- 37%
+- 14%
+! e^{−kλ/2} = e^{−π} ≈ 0,043. 37% jest na głębokości λ/(2π).
+
+# L8 17
+Fala na wodzie biegnie w prawo. Cząstka wody na grzbiecie porusza się:
++ w prawo
+- w lewo
+- pionowo w górę
+- nie porusza się
+! Na grzbiecie do przodu, w dolinie do tyłu. Orbity są zgodne z ruchem wskazówek zegara.
+
+# L8 7
+W pewnym ośrodku prędkość fazowa jest proporcjonalna do długości fali. Prędkość grupowa wynosi:
++ 0
+- v_f
+- v_f/2
+- 2v_f
+! v_g = v − λdv/dλ = v − v. Równoważnie: ω = vk = const.
+
+# L8 30
+Do wody dodano niewiele pęcherzyków powietrza. Prędkość dźwięku:
++ mocno maleje, bo rośnie ściśliwość
+- mocno maleje, bo rośnie gęstość
+- rośnie, bo maleje gęstość
+- prawie się nie zmienia, bo pęcherzyków jest mało
+! v = 1/√(ρK). Powietrze ma ściśliwość K o 4 rzędy większą niż woda, więc K mieszaniny rośnie.
+
+# L9 11 *
+Gaussowską paczkę falową zwężono 2 razy w przestrzeni. Jej widmo w k:
++ rozszerzyło się 2 razy
+- zwęziło się 2 razy
+- rozszerzyło się 4 razy
+- nie zmieniło szerokości
+! σ_k = 1/σ_x.
+
+# L9 10
+Impuls prostokątny o szerokości a. Pierwsze zero jego transformaty Fouriera jest dla:
++ k = 2π/a
+- k = π/a
+- k = 1/a
+- k = a/(2π)
+! g(k) ~ sin(ka/2)/(ka/2), a pierwsze zero jest dla ka/2 = π.
+
+# L9 18
+ω(k) jest liniowe, ω = ω_0 + v_g(k − k_0), ale v_f ≠ v_g. Obwiednia paczki:
++ zachowuje kształt i porusza się z v_g
+- zachowuje kształt i porusza się z v_f
+- rozszerza się, bo v_f ≠ v_g
+- zwęża się, bo v_f ≠ v_g
+! Rozszerzanie powoduje dopiero wyraz kwadratowy (k − k_0)². Grzbiety przesuwają się względem obwiedni.
+
+# L9 5 *
+Dla „wiszącego węża” ω² = v_∞²k² + g/L. Prawdziwe jest:
++ v_f·v_g = v_∞²
+- v_f = v_g = v_∞
+- v_f < v_∞ < v_g
+- v_f + v_g = 2v_∞
+! 2ωdω = 2v_∞²kdk, więc (ω/k)(dω/dk) = v_∞². Stąd v_f > v_∞ > v_g.
+
+# L9 6
+Koniec „wiszącego węża” poruszamy z częstością mniejszą od \s{g/L}. Wzdłuż węża:
++ wychylenie maleje wykładniczo, fala nie biegnie
+- biegnie fala o prędkości mniejszej od v_∞
+- biegnie fala o bardzo dużej długości
+- powstaje fala stojąca z węzłami
+! k² < 0, więc rozwiązaniem jest e^{−κz}cos ωt. To obszar zabroniony.
+
+# L9 4
+Dla sztywnej struny ω = vk√(1 + αk²), α > 0. Wyższe harmoniczne są:
++ wyższe niż wielokrotności podstawowej, dyspersja anomalna
+- niższe niż wielokrotności podstawowej, dyspersja normalna
+- dokładnymi wielokrotnościami podstawowej
+- wyższe niż wielokrotności podstawowej, dyspersja normalna
+! ω(k) zakrzywia się w górę, więc v_g > v_f.
+
+# L9 20
+Dwie gaussowskie paczki, wąska i szeroka, startują w tym samym ośrodku dyspersyjnym. Po długim czasie szersza będzie:
++ ta, która na początku była węższa
+- ta, która na początku była szersza
+- żadna, szerokości pozostaną stałe
+- obie będą równe, bo ośrodek jest ten sam
+! σ(t) = σ_x√(1 + Γ²t²/σ_x⁴) → Γt/σ_x. Wąska paczka ma szersze widmo.
+
+# L9 17
+Dla fal o relacji ω = Ck² zachodzi:
++ v_g = 2v_f
+- v_g = v_f
+- v_g = v_f/2
+- v_g = −v_f
+! v_f = Ck, v_g = 2Ck. To dyspersja anomalna.
+
+# L9 14
+Gaussowską paczkę przesunięto w przestrzeni o x_0, nie zmieniając kształtu. W jej transformacie g(k):
++ zmieniła się tylko faza, a |g(k)| nie
+- maksimum |g(k)| przesunęło się o x_0
+- |g(k)| stało się szersze
+- |g(k)| zmalało odwrotnie proporcjonalnie do x_0
+! Przesunięcie daje czynnik e^{−ikx_0} o module 1. Maksimum |g(k)| wyznacza k_c.
+
+# L9 9
+Ciąg jednakowych paczek falowych powtarza się co odległość D. Zwiększamy D, nie zmieniając kształtu paczki. W widmie k:
++ linie się zagęszczają, a szerokość obwiedni widma zostaje
+- linie się rozsuwają, a szerokość obwiedni widma zostaje
+- linie się zagęszczają, a obwiednia widma się zwęża
+- nic się nie zmienia, bo paczka jest ta sama
+! Odstęp linii to 2π/D, a szerokość obwiedni zależy od szerokości paczki. Dla D → ∞ widmo staje się ciągłe.
