@@ -12,8 +12,7 @@ To nieoficjalne materiały do nauki i mogą zawierać błędy.
 
 ## Uwagi i nowe pytania
 
-- [Co mogę poprawić?](https://github.com/danyathecoder/fizyka-3-drgania-i-fale/issues/new?template=uwaga.yml)
-- [Zaproponuj pytanie](https://github.com/danyathecoder/fizyka-3-drgania-i-fale/issues/new?template=nowe-pytanie.yml)
+[Zgłoś błąd, zaproponuj pytanie albo napisz, co mogę poprawić](https://forms.gle/tgC5NgGafNDnKxSC9). Formularz jest anonimowy i nie wymaga logowania.
 
 ## Jak dodać pytanie w kodzie
 
