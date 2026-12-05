@@ -1,50 +1,50 @@
 # L1 13
-Masa m wisi na dwóch sprężynach połączonych szeregowo, o współczynnikach α i 2α. Częstość drgań wynosi:
-+ \s{\f{2α}{3m}}
-- \s{\f{3α}{m}}
-- \s{\f{3α}{2m}}
-- \s{\f{α}{3m}}
-! Szeregowo dodają się odwrotności: 1/α̂ = 1/α + 1/(2α), więc α̂ = 2α/3. Wynik 3α to połączenie równoległe.
+Masa $m$ wisi na dwóch sprężynach połączonych szeregowo, o współczynnikach $\alpha$ i $2\alpha$. Częstość drgań wynosi:
++ $\sqrt{\dfrac{2\alpha}{3m}}$
+- $\sqrt{\dfrac{3\alpha}{m}}$
+- $\sqrt{\dfrac{3\alpha}{2m}}$
+- $\sqrt{\dfrac{\alpha}{3m}}$
+! Szeregowo dodają się odwrotności: $1/\hat{\alpha} = 1/\alpha + 1/(2\alpha)$, więc $\hat{\alpha} = 2\alpha/3$. Wynik $3\alpha$ to połączenie równoległe.
 
 # L1 16 *
-Oscylator ma w t = 0 wychylenie x_0 > 0 i prędkość V_0 = +ω_0x_0. Zapisujemy x = A_0cos(ω_0t + δ). Wtedy:
-+ A_0 = √2·x_0, δ = −π/4
-- A_0 = √2·x_0, δ = +π/4
-- A_0 = 2x_0, δ = −π/4
-- A_0 = x_0, δ = −π/2
-! tg δ = −V_0/(ω_0x_0) = −1. Prędkość początkowa jest dodatnia, więc maksimum dopiero nastąpi i δ < 0.
+Oscylator ma w $t = 0$ wychylenie $x_0 > 0$ i prędkość $V_0 = +\omega_0x_0$. Zapisujemy $x = A_0\cos (\omega_0t + \delta)$. Wtedy:
++ $A_0 = \sqrt{2}\cdot x_0$, $\delta = -\pi/4$
+- $A_0 = \sqrt{2}\cdot x_0$, $\delta = +\pi/4$
+- $A_0 = 2x_0$, $\delta = -\pi/4$
+- $A_0 = x_0$, $\delta = -\pi/2$
+! $\operatorname{tg} \delta = -V_0/(\omega_0x_0) = -1$. Prędkość początkowa jest dodatnia, więc maksimum dopiero nastąpi i $\delta < 0$.
 
 # L1 20
-Oscylator bez tłumienia jest w punkcie x = A/2. Jaką część całkowitej energii stanowi energia kinetyczna?
-+ 3/4
-- 1/2
-- 1/4
-- 1/√2
-! E_p ~ x², więc E_p = E/4, a reszta to energia kinetyczna. Równy podział jest dla x = A/√2.
+Oscylator bez tłumienia jest w punkcie $x = A/2$. Jaką część całkowitej energii stanowi energia kinetyczna?
++ $3/4$
+- $1/2$
+- $1/4$
+- $1/\sqrt{2}$
+! $E_p \sim x^2$, więc $E_p = E/4$, a reszta to energia kinetyczna. Równy podział jest dla $x = A/\sqrt{2}$.
 
 # L1 29
-Cienki jednorodny pręt o długości L waha się wokół osi przechodzącej przez jego koniec. Wahadło matematyczne o tym samym okresie ma długość:
-+ 2L/3
-- L/2
-- L
-- 3L/2
-! ω_0² = mgh/I = mg(L/2)/(mL²/3) = 3g/(2L). Środek masy jest w L/2, ale okres zależy też od I.
+Cienki jednorodny pręt o długości $L$ waha się wokół osi przechodzącej przez jego koniec. Wahadło matematyczne o tym samym okresie ma długość:
++ $2L/3$
+- $L/2$
+- $L$
+- $3L/2$
+! $\omega_0^2 = mgh/I = mg(L/2)/(mL^2/3) = 3g/(2L)$. Środek masy jest w $L/2$, ale okres zależy też od $I$.
 
 # L1 31
-W obwodzie LC pojemność zwiększono 4 razy, zostawiając ten sam ładunek maksymalny Q_0. Energia i częstość drgań:
+W obwodzie LC pojemność zwiększono 4 razy, zostawiając ten sam ładunek maksymalny $Q_0$. Energia i częstość drgań:
 + energia spadła 4 razy, częstość spadła 2 razy
 - energia wzrosła 4 razy, częstość spadła 2 razy
 - energia się nie zmieniła, częstość spadła 4 razy
 - energia spadła 4 razy, częstość spadła 4 razy
-! E = Q_0²/(2C), a ω_0 = 1/√(LC). Pojemność odpowiada 1/α, nie α.
+! $E = Q_0^2/(2C)$, a $\omega_0 = 1/\sqrt{LC}$. Pojemność odpowiada $1/\alpha$, nie $\alpha$.
 
 # L1 10
-Cząstka ma energię potencjalną U(x) = cx⁴, c > 0. Jej małe drgania wokół x = 0 są:
+Cząstka ma energię potencjalną $U(x) = cx^4$, $c > 0$. Jej małe drgania wokół $x = 0$ są:
 + okresowe, a okres rośnie, gdy amplituda maleje
-- harmoniczne, o częstości zależnej tylko od c i m
+- harmoniczne, o częstości zależnej tylko od $c$ i $m$
 - okresowe, a okres nie zależy od amplitudy
-- niemożliwe, bo druga pochodna U w zerze znika
-! Przybliżenie harmoniczne wymaga U″(x_0) > 0. Tu U″(0) = 0, siła ~ x³, a okres T ~ 1/A.
+- niemożliwe, bo druga pochodna $U$ w zerze znika
+! Przybliżenie harmoniczne wymaga $U''(x_0) > 0$. Tu $U''(0) = 0$, siła $\sim x^3$, a okres $T \sim 1/A$.
 
 # L1 32 *
 Przenosimy na Księżyc: (1) wahadło matematyczne, (2) wahadło torsyjne, (3) masę na pionowej sprężynie, (4) wahadło fizyczne. Okres zmieni się dla:
@@ -52,7 +52,7 @@ Przenosimy na Księżyc: (1) wahadło matematyczne, (2) wahadło torsyjne, (3) m
 - tylko (1)
 - (1), (3) i (4)
 - wszystkich czterech
-! g występuje tylko we wzorach g/L oraz mgh/I. W pionowej sprężynie g przesuwa położenie równowagi, ale nie zmienia α/m.
+! $g$ występuje tylko we wzorach $g/L$ oraz $mgh/I$. W pionowej sprężynie $g$ przesuwa położenie równowagi, ale nie zmienia $\alpha/m$.
 
 # L2 3 *
 Dwa kamertony mają częstotliwości 440 Hz i 444 Hz i równe amplitudy. Ile razy na sekundę słychać maksimum głośności?
@@ -60,66 +60,66 @@ Dwa kamertony mają częstotliwości 440 Hz i 444 Hz i równe amplitudy. Ile raz
 - 2
 - 442
 - 8
-! Obwiednia to cos(Δωt/2), czyli 2 Hz, ale głośność jest maksymalna przy +1 i przy −1, więc 4 razy na sekundę.
+! Obwiednia to $\cos (\Delta \omega t/2)$, czyli 2 Hz, ale głośność jest maksymalna przy $+1$ i przy $-1$, więc 4 razy na sekundę.
 
 # L2 2
-Składamy wzdłuż jednej osi dwa drgania o tej samej częstości, amplitudach 3 i 4 oraz różnicy faz π/2. Amplituda wypadkowa:
+Składamy wzdłuż jednej osi dwa drgania o tej samej częstości, amplitudach 3 i 4 oraz różnicy faz $\pi/2$. Amplituda wypadkowa:
 + 5
 - 7
 - 1
 - 3,5
-! Dla różnicy faz π/2 amplitudy dodają się jak boki trójkąta prostokątnego. 7 byłoby dla faz zgodnych, 1 dla przeciwnych.
+! Dla różnicy faz $\pi/2$ amplitudy dodają się jak boki trójkąta prostokątnego. 7 byłoby dla faz zgodnych, 1 dla przeciwnych.
 
 # L2 5
-Punkt porusza się według x = a cos ωt, y = b cos(ωt + π). Torem jest:
-+ odcinek prostej y = −(b/a)x
-- odcinek prostej y = +(b/a)x
-- elipsa o osiach wzdłuż x i y
-- elipsa nachylona, bo a ≠ b
-! cos(ωt + π) = −cos ωt. Elipsa współosiowa z układem jest dla δ = ±π/2.
+Punkt porusza się według $x = a \cos \omega t$, $y = b \cos (\omega t + \pi)$. Torem jest:
++ odcinek prostej $y = -(b/a)x$
+- odcinek prostej $y = +(b/a)x$
+- elipsa o osiach wzdłuż $x$ i $y$
+- elipsa nachylona, bo $a \ne b$
+! $\cos (\omega t + \pi) = -\cos \omega t$. Elipsa współosiowa z układem jest dla $\delta = \pm \pi/2$.
 
 # L2 6
-Drgania prostopadłe mają stosunek częstości ω_1/ω_2 = √2. Krzywa Lissajous:
+Drgania prostopadłe mają stosunek częstości $\omega_1/\omega_2 = \sqrt{2}$. Krzywa Lissajous:
 + nigdy się nie zamknie
-- zamknie się po √2 okresach
+- zamknie się po $\sqrt{2}$ okresach
 - zamknie się, jeśli różnica faz wynosi 0
 - jest elipsą, bo częstości są bliskie
-! Krzywa jest zamknięta tylko wtedy, gdy ω_1/ω_2 jest stosunkiem liczb naturalnych.
+! Krzywa jest zamknięta tylko wtedy, gdy $\omega_1/\omega_2$ jest stosunkiem liczb naturalnych.
 
 # L2 14 *
 Dwa jednakowe wahadła połączone sprężyną. Wychylamy tylko pierwsze, drugie trzymamy w równowadze, i puszczamy oba bez prędkości. Ruch układu:
 + zawiera oba drgania własne z równymi amplitudami
-- jest drganiem własnym o częstości \s{g/l}
-- jest drganiem własnym o częstości \s{g/l + 2α/m}
+- jest drganiem własnym o częstości $\sqrt{g/l}$
+- jest drganiem własnym o częstości $\sqrt{g/l + 2\alpha/m}$
 - ma częstość będącą średnią obu częstości własnych
-! (a_0, 0) = ½a_0(1, 1) + ½a_0(1, −1). Dlatego energia wędruje między wahadłami.
+! $(a_0, 0) = \tfrac{1}{2}a_0(1, 1) + \tfrac{1}{2}a_0(1, -1)$. Dlatego energia wędruje między wahadłami.
 
 # L2 12 *
-Ściana, sprężyna α, masa m, sprężyna α, masa m, sprężyna α, ściana. Masy drgają dokładnie w przeciwfazie. Wtedy ω² wynosi:
-+ 3α/m
-- α/m
-- 2α/m
-- 4α/m
-! Środkowa sprężyna zmienia długość o 2x, więc na masę działa −αx − 2αx = −3αx. W fazie środkowa nie pracuje i ω² = α/m.
+Ściana, sprężyna $\alpha$, masa $m$, sprężyna $\alpha$, masa $m$, sprężyna $\alpha$, ściana. Masy drgają dokładnie w przeciwfazie. Wtedy $\omega^2$ wynosi:
++ $3\alpha/m$
+- $\alpha/m$
+- $2\alpha/m$
+- $4\alpha/m$
+! Środkowa sprężyna zmienia długość o $2x$, więc na masę działa $-\alpha x - 2\alpha x = -3\alpha x$. W fazie środkowa nie pracuje i $\omega^2 = \alpha/m$.
 
 # L2 31
-Stosunek amplitudy trzeciej harmonicznej do pierwszej dla przebiegu trójkątnego (T) i prostokątnego (P) wynosi:
-+ T: 1/9, P: 1/3
-- T: 1/3, P: 1/9
-- T: 1/9, P: 1/9
-- T: 1/6, P: 1/3
-! Trójkąt: 1/n². Prostokąt: 1/n. Prostokąt ma skoki, więc jego harmoniczne maleją wolniej.
+Stosunek amplitudy trzeciej harmonicznej do pierwszej dla przebiegu trójkątnego $(T)$ i prostokątnego $(P)$ wynosi:
++ $T$: $1/9$, $P$: $1/3$
+- $T$: $1/3$, $P$: $1/9$
+- $T$: $1/9$, $P$: $1/9$
+- $T$: $1/6$, $P$: $1/3$
+! Trójkąt: $1/n^2$. Prostokąt: $1/n$. Prostokąt ma skoki, więc jego harmoniczne maleją wolniej.
 
 # L2 30
-Rozwijamy sin²(ωt) w szereg Fouriera. Niezerowe są:
-+ składowa stała 1/2 i −½cos 2ωt
-- składowa stała 1/2 i ½cos 2ωt
-- tylko ½sin 2ωt
+Rozwijamy $\sin^2(\omega t)$ w szereg Fouriera. Niezerowe są:
++ składowa stała $1/2$ i $-\tfrac{1}{2}\cos 2\omega t$
+- składowa stała $1/2$ i $\tfrac{1}{2}\cos 2\omega t$
+- tylko $\tfrac{1}{2}\sin 2\omega t$
 - nieskończenie wiele składników, bo funkcja jest nieliniowa
-! sin²x = ½ − ½cos 2x. Ten sam krok jest w serii 2 treningowej, zad. 3 i 6.
+! $\sin^2x = \tfrac{1}{2} - \tfrac{1}{2}\cos 2x$. Ten sam krok jest w serii 2 treningowej, zad. 3 i 6.
 
 # L2 18
-W symetrycznym drganiu rozciągającym cząsteczki CO_2 atom węgla:
+W symetrycznym drganiu rozciągającym cząsteczki $\mathrm{CO_2}$ atom węgla:
 + spoczywa, a atomy tlenu poruszają się przeciwnie
 - porusza się w fazie z oboma atomami tlenu
 - porusza się przeciwnie do obu atomów tlenu
@@ -127,20 +127,20 @@ W symetrycznym drganiu rozciągającym cząsteczki CO_2 atom węgla:
 ! Środek masy musi spoczywać. Ruch C przeciwny do obu O to drganie asymetryczne, a prostopadły to zginające.
 
 # L3 20 *
-Dla oscylatora β = 0,6ω_0. Częstość drgań swobodnych tłumionych wynosi:
-+ 0,8ω_0
-- 0,4ω_0
-- 0,53ω_0
-- 1,17ω_0
-! ω = √(ω_0² − β²) = ω_0√(1 − 0,36). Wartość 0,53 daje √(ω_0² − 2β²), czyli rezonans amplitudy.
+Dla oscylatora $\beta = 0{,}6\omega_0$. Częstość drgań swobodnych tłumionych wynosi:
++ $0{,}8\omega_0$
+- $0{,}4\omega_0$
+- $0{,}53\omega_0$
+- $1{,}17\omega_0$
+! $\omega = \sqrt{\omega_0^2 - \beta^2} = \omega_0\sqrt{1 - 0{,}36}$. Wartość 0,53 daje $\sqrt{\omega_0^2 - 2\beta^2}$, czyli rezonans amplitudy.
 
 # L3 24 *
-Amplituda słabo tłumionego oscylatora maleje e razy w ciągu 10 s. Średnia energia maleje e razy w ciągu:
+Amplituda słabo tłumionego oscylatora maleje $e$ razy w ciągu 10 s. Średnia energia maleje $e$ razy w ciągu:
 + 5 s
 - 10 s
 - 20 s
 - 100 s
-! Amplituda ~ e^{−βt}, energia ~ e^{−2βt}. Energia gaśnie dwa razy szybciej.
+! Amplituda $\sim e^{-\beta t}$, energia $\sim e^{-2\beta t}$. Energia gaśnie dwa razy szybciej.
 
 # L3 21 *
 Amplituda maleje o połowę po 10 pełnych drganiach. Dobroć układu wynosi około:
@@ -148,39 +148,39 @@ Amplituda maleje o połowę po 10 pełnych drganiach. Dobroć układu wynosi oko
 - 14
 - 90
 - 4,5
-! Λ = ln2/10 ≈ 0,069, a Q = π/Λ ≈ 45. Wartość 14 to 1/Λ, czyli liczba drgań, po których amplituda spada e razy.
+! $\Lambda = \ln 2/10 \approx 0{,}069$, a $Q = \pi/\Lambda \approx 45$. Wartość 14 to $1/\Lambda$, czyli liczba drgań, po których amplituda spada $e$ razy.
 
 # L3 21
-Układ o dobroci Q = 100 drga swobodnie. Amplituda zmaleje e razy po około:
+Układ o dobroci $Q = 100$ drga swobodnie. Amplituda zmaleje $e$ razy po około:
 + 32 drganiach
 - 100 drganiach
 - 314 drganiach
 - 16 drganiach
-! Q = πn_e, więc n_e = 100/π ≈ 32. Po 16 drganiach e razy spada energia.
+! $Q = \pi n_e$, więc $n_e = 100/\pi \approx 32$. Po 16 drganiach $e$ razy spada energia.
 
 # L3 28 *
-Tłumienie krytyczne, start z x_0 bez prędkości. Po czasie t = 1/β wychylenie wynosi:
-+ 2x_0/e ≈ 0,74x_0
-- x_0/e ≈ 0,37x_0
+Tłumienie krytyczne, start z $x_0$ bez prędkości. Po czasie $t = 1/\beta$ wychylenie wynosi:
++ $2x_0/e \approx 0{,}74x_0$
+- $x_0/e \approx 0{,}37x_0$
 - 0, bo układ osiąga wtedy równowagę
-- x_0/2
-! x = x_0(1 + βt)e^{−βt}. Sam czynnik e^{−βt} nie spełnia warunku v(0) = 0.
+- $x_0/2$
+! $x = x_0(1 + \beta t)e^{-\beta t}$. Sam czynnik $e^{-\beta t}$ nie spełnia warunku $v(0) = 0$.
 
 # L3 29
-Tłumienie krytyczne, start z x = 0 z prędkością V_0. Największe wychylenie wynosi:
-+ \f{V_0}{eβ}, dla t = 1/β
-- \f{V_0}{β}, dla t = 1/β
-- \f{V_0}{eβ}, dla t = 1/(2β)
-- \f{V_0}{2β}, dla t → ∞
-! x = V_0te^{−βt}, a pochodna znika dla t = 1/β.
+Tłumienie krytyczne, start z $x = 0$ z prędkością $V_0$. Największe wychylenie wynosi:
++ $\dfrac{V_0}{e\beta}$, dla $t = 1/\beta$
+- $\dfrac{V_0}{\beta}$, dla $t = 1/\beta$
+- $\dfrac{V_0}{e\beta}$, dla $t = 1/(2\beta)$
+- $\dfrac{V_0}{2\beta}$, dla $t \to \infty$
+! $x = V_0te^{-\beta t}$, a pochodna znika dla $t = 1/\beta$.
 
 # L3 32 *
-Oscylator jest bardzo silnie tłumiony (β ≫ ω_0). Podwajamy współczynnik oporu b. Powrót do równowagi po wychyleniu:
+Oscylator jest bardzo silnie tłumiony $(\beta \gg \omega_0)$. Podwajamy współczynnik oporu $b$. Powrót do równowagi po wychyleniu:
 + trwa około 2 razy dłużej
 - trwa około 2 razy krócej
 - trwa około 4 razy krócej
-- trwa tyle samo, bo decyduje ω_0
-! x ≈ x_0e^{−ω_0²t/(2β)}. Powyżej tłumienia krytycznego większy opór spowalnia powrót.
+- trwa tyle samo, bo decyduje $\omega_0$
+! $x \approx x_0e^{-\omega_0^2t/(2\beta)}$. Powyżej tłumienia krytycznego większy opór spowalnia powrót.
 
 # L3 30 *
 Silnie tłumiony oscylator po puszczeniu lub popchnięciu:
@@ -192,75 +192,75 @@ Silnie tłumiony oscylator po puszczeniu lub popchnięciu:
 
 # L3 34 *
 W szeregowym obwodzie RLC tłumienie jest krytyczne, gdy:
-+ R = 2\s{L/C}
-- R = \s{L/C}
-- R = ½\s{L/C}
-- R = 2\s{C/L}
-! β = R/(2L), ω_0 = 1/√(LC), warunek β = ω_0. Wynik ½√(L/C) dotyczy obwodu równoległego.
++ $R = 2\sqrt{L/C}$
+- $R = \sqrt{L/C}$
+- $R = \tfrac{1}{2}\sqrt{L/C}$
+- $R = 2\sqrt{C/L}$
+! $\beta = R/(2L)$, $\omega_0 = 1/\sqrt{LC}$, warunek $\beta = \omega_0$. Wynik $\tfrac{1}{2}\sqrt{L/C}$ dotyczy obwodu równoległego.
 
 # L3 34
-W szeregowym RLC podwajamy R i L, a C zmniejszamy 2 razy. Przebieg Q(t)/Q_0 dla tych samych warunków początkowych:
+W szeregowym RLC podwajamy $R$ i $L$, a $C$ zmniejszamy 2 razy. Przebieg $Q(t)/Q_0$ dla tych samych warunków początkowych:
 + nie zmieni się wcale
 - będzie gasł 2 razy szybciej
 - będzie miał 2 razy mniejszą częstość
 - przejdzie w tłumienie krytyczne
-! β = R/(2L) i ω_0² = 1/(LC) pozostają takie same, a tylko one są w równaniu.
+! $\beta = R/(2L)$ i $\omega_0^2 = 1/(LC)$ pozostają takie same, a tylko one są w równaniu.
 
 # L3 22
-Słabo tłumiony oscylator puszczamy z x_0 bez prędkości. W zapisie x = Ae^{−βt}cos(ωt + δ) stała A jest:
-+ większa od x_0, bo A = x_0ω_0/ω
-- równa x_0, bo puszczamy bez prędkości
-- mniejsza od x_0, bo działa tłumienie
-- równa x_0, ale tylko gdy δ = 0
-! Z v(0) = 0 wynika tg δ = −β/ω, więc δ ≠ 0 i A = x_0/cos δ > x_0.
+Słabo tłumiony oscylator puszczamy z $x_0$ bez prędkości. W zapisie $x = Ae^{-\beta t}\cos (\omega t + \delta)$ stała $A$ jest:
++ większa od $x_0$, bo $A = x_0\omega_0/\omega$
+- równa $x_0$, bo puszczamy bez prędkości
+- mniejsza od $x_0$, bo działa tłumienie
+- równa $x_0$, ale tylko gdy $\delta = 0$
+! Z $v(0) = 0$ wynika $\operatorname{tg} \delta = -\beta/\omega$, więc $\delta \ne 0$ i $A = x_0/\cos \delta > x_0$.
 
 # L3 25 *
-Średnia moc tracona przez słabo tłumiony oscylator o chwilowej średniej energii E wynosi:
-+ 2βE
-- βE
-- ω_0E
-- 2βE²
-! E ~ e^{−2βt}, więc |dE/dt| = 2βE = αβA²e^{−2βt}. To odpowiedź do serii 3, zad. 7.
+Średnia moc tracona przez słabo tłumiony oscylator o chwilowej średniej energii $E$ wynosi:
++ $2\beta E$
+- $\beta E$
+- $\omega_0E$
+- $2\beta E^2$
+! $E \sim e^{-2\beta t}$, więc $|dE/dt| = 2\beta E = \alpha \beta A^2e^{-2\beta t}$. To odpowiedź do serii 3, zad. 7.
 
 # L3 7
-Wahadło matematyczne wychylono o 60° i puszczono. W porównaniu z małymi drganiami jego okres jest:
+Wahadło matematyczne wychylono o $60^\circ$ i puszczono. W porównaniu z małymi drganiami jego okres jest:
 + większy o około 7%
 - większy o około 25%
 - mniejszy o około 7%
-- taki sam, bo okres zależy tylko od L i g
-! T = T_0(1 + ¼sin²(θ_0/2) + …). Składnik ¼ jest mnożony przez sin²30° = ¼.
+- taki sam, bo okres zależy tylko od $L$ i $g$
+! $T = T_0(1 + \tfrac{1}{4}\sin^2(\theta_0/2) + \dots)$. Składnik $\tfrac{1}{4}$ jest mnożony przez $\sin^2 30^\circ = \tfrac{1}{4}$.
 
 # L3 14
-Potencjał ma postać U = ½kx² − ⅓skx³. Które zdanie o drganiach jest prawdziwe?
-+ Średnie położenie przesuwa się proporcjonalnie do A²
-- Średnie położenie pozostaje w x = 0
-- Pojawia się składowa o częstości ω_0/2
-- Pojawia się tylko składowa o częstości 3ω_0
-! ⟨x⟩ = ½sA² ~ T, stąd rozszerzalność cieplna. Dochodzi też składowa 2ω_0.
+Potencjał ma postać $U = \tfrac{1}{2}kx^2 - \tfrac{1}{3}skx^3$. Które zdanie o drganiach jest prawdziwe?
++ Średnie położenie przesuwa się proporcjonalnie do $A^2$
+- Średnie położenie pozostaje w $x = 0$
+- Pojawia się składowa o częstości $\omega_0/2$
+- Pojawia się tylko składowa o częstości $3\omega_0$
+! $\langle x\rangle = \tfrac{1}{2}sA^2 \sim T$, stąd rozszerzalność cieplna. Dochodzi też składowa $2\omega_0$.
 
 # L3 10
-Dla U = U_0[(R_0/r)^{12} − 2(R_0/r)^6] współczynnik sprężystości małych drgań wynosi:
-+ 72U_0/R_0²
-- 36U_0/R_0²
-- 12U_0/R_0²
-- 144U_0/R_0²
-! U″(R_0) = U_0(12·13 − 2·6·7)/R_0² = 72U_0/R_0².
+Dla $U = U_0[(R_0/r)^{12} - 2(R_0/r)^6]$ współczynnik sprężystości małych drgań wynosi:
++ $72U_0/R_0^2$
+- $36U_0/R_0^2$
+- $12U_0/R_0^2$
+- $144U_0/R_0^2$
+! $U''(R_0) = U_0(12\cdot 13 - 2\cdot 6\cdot 7)/R_0^2 = 72U_0/R_0^2$.
 
 # L3 17
-Opór ma wartość Dv². Masa skoczka wzrasta 4 razy, a D się nie zmienia. Prędkość graniczna:
+Opór ma wartość $Dv^2$. Masa skoczka wzrasta 4 razy, a $D$ się nie zmienia. Prędkość graniczna:
 + wzrośnie 2 razy
 - wzrośnie 4 razy
 - nie zmieni się
 - wzrośnie 16 razy
-! v_t = √(mg/D). Czterokrotny wzrost byłby dla oporu liniowego −bv.
+! $v_t = \sqrt{mg/D}$. Czterokrotny wzrost byłby dla oporu liniowego $-bv$.
 
 # L3 15
-Kulka na nici drga w powietrzu z oporem Stokesa. Bierzemy kulkę z tego samego materiału o 2 razy większym promieniu. Współczynnik β:
+Kulka na nici drga w powietrzu z oporem Stokesa. Bierzemy kulkę z tego samego materiału o 2 razy większym promieniu. Współczynnik $\beta$:
 + zmaleje 4 razy
 - wzrośnie 2 razy
 - zmaleje 8 razy
 - zmaleje 2 razy
-! β = 6πηR/(2m), a m ~ R³, więc β ~ 1/R². Por. seria 3, zad. 1.
+! $\beta = 6\pi \eta R/(2m)$, a $m \sim R^3$, więc $\beta \sim 1/R^2$. Por. seria 3, zad. 1.
 
 # L3 26
 Układ traci 1% energii w ciągu każdego okresu. Jego dobroć wynosi około:
@@ -268,4 +268,4 @@ Układ traci 1% energii w ciągu każdego okresu. Jego dobroć wynosi około:
 - 100
 - 314
 - 50
-! Q = 2πE/ΔE = 2π/0,01. Wartość 314 wyjdzie, jeśli 1% dotyczy amplitudy.
+! $Q = 2\pi E/\Delta E = 2\pi/0{,}01$. Wartość 314 wyjdzie, jeśli 1% dotyczy amplitudy.

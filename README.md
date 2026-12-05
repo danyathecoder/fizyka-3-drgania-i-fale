@@ -28,6 +28,6 @@ Treść pytania
 ! wyjaśnienie
 ```
 
-`L3 20` to wykład 3, strona 20 w PDF. Gwiazdka oznacza pytanie do testów „Najważniejsze”. Indeksy zapisuje się jako `x_0` lub `x_{max}`, potęgi jako `e^{−βt}`, ułamek jako `\f{a}{b}`, pierwiastek jako `\s{x}`.
+`L3 20` to wykład 3, strona 20 w PDF. Gwiazdka oznacza pytanie do testów „Najważniejsze”. Wzory pisze się w LaTeX-u między znakami `$`, np. `$\omega = \sqrt{\omega_0^2 - \beta^2}$`.
 
-Potem `python3 build.py` tworzy nowy `index.html`.
+Potem `npm install` i `python3 build.py` tworzą nowy `index.html`. Wzory renderuje [KaTeX](https://katex.org) przy budowaniu, a czcionki (KaTeX i Latin Modern) są wklejone w plik, więc strona nie pobiera nic z zewnątrz.

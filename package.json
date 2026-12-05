@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 build.py"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "latex.css": "1.14.0"
+  }
+}
