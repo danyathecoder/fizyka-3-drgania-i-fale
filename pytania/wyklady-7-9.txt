@@ -76,7 +76,7 @@ Samolot leci z prędkością 2 razy większą od dźwięku. Kąt między osią a
 - $60^\circ$
 - $45^\circ$
 - $26{,}6^\circ$
-! $\sin \theta = v/v_S = 1/2$. Wartość $26{,}6^\circ$ to błędne użycie tangensa.
+! $\sin \theta = v/v_S = 1/2$. Pytanie dotyczy połowy stożka (od osi do powierzchni). $60^\circ$ to cały kąt rozwarcia, a $26{,}6^\circ$ to błędne użycie tangensa.
 
 # L7 34
 Samolot leci z prędkością 2 Ma na wysokości 5100 m (dźwięk: 340 m/s). Grom dotrze do obserwatora po przelocie nad jego głową po około:
