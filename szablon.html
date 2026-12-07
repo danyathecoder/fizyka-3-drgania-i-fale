@@ -30,10 +30,10 @@ input{accent-color:var(--acc);flex:none;margin:0;position:relative;top:.12em}.op
 const Q=/*DATA*/,CORE=/*CORE*/;
 const form=(typ,pytanie="")=>"https://docs.google.com/forms/d/e/1FAIpQLSdKzy49XRScP-pp4YXAVI7nF1sCo1U07VpP5D-OrgCA2DD9EA/viewform?usp=pp_url&entry.57325792="+encodeURIComponent(typ)+(pytanie&&"&entry.1672110017="+encodeURIComponent(pytanie));
 const W=["","Drgania, wahadła, LC","Składanie drgań, Fourier","Tłumienie","Rezonans","Łańcuch mas, dyspersja","Fale na strunie i membranie","Dźwięk, Doppler","Granice ośrodków, fale na wodzie","Paczki falowe"];
-const K="f3-testy";let S={best:{},wrong:[]};try{S=Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const K="f3-testy";let S={best:{},last:{},wrong:[]};try{S=Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
 S.wrong=S.wrong.filter(i=>Q.some(q=>q.i===i));const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 const m=document.getElementById("m");let tick;
-function home(){clearInterval(tick);const tile=t=>{const b=S.best["t"+t];return `<button class="tile" data-t="${t}"><b>Test ${t+1}</b><span>${b==null?"jeszcze nie":"najlepszy: "+b+"/10"}</span></button>`};
+function home(){clearInterval(tick);const tile=t=>{const b=S.best["t"+t];const z=S.last["t"+t]??"–";return `<button class="tile" data-t="${t}"><b>Test ${t+1}</b><span>${b==null?"jeszcze nie":"ostatnio "+z+", najlepszy "+b+"/10"}</span></button>`};
 const r=n=>[...Array(n).keys()];
 m.innerHTML=`<header><h1>Fizyka III: testy z drgań i fal</h1><p>Wydział Fizyki UW</p><div class="abs"><b>Streszczenie</b><p>${Q.length} pytań abcd z wykładów 1–9. Jeden test to około 10 pytań i 30 minut, jak na kolokwium. Wyniki zapisują się tylko w Twojej przeglądarce.</p><p class="mut"><em>To nieoficjalne materiały do nauki i mogą zawierać błędy.</em></p></div></header>
 <h2>Najważniejsze</h2><div class="grid">${r(CORE).map(tile).join("")}</div>
@@ -44,7 +44,8 @@ m.innerHTML=`<header><h1>Fizyka III: testy z drgań i fal</h1><p>Wydział Fizyki
 m.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>run(Q.filter(q=>q.t==b.dataset.t),"Test "+(+b.dataset.t+1),"t"+b.dataset.t,30));
 m.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>run(Q.filter(q=>q.l==b.dataset.l),"Wykład "+b.dataset.l,null,0));
 m.querySelector("#w").onclick=()=>run(Q.filter(q=>S.wrong.includes(q.i)),"Błędy",null,0);scrollTo(0,0)}
-function run(L,name,key,min){clearInterval(tick);const end=Date.now()+min*6e4;
+const mix=x=>{x=[...x];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x};
+function run(L,name,key,min){clearInterval(tick);L=mix(L).map(q=>{const o=mix([0,1,2,3]);return {...q,a:o.map(j=>q.a[j]),k:o.indexOf(q.k)}});const end=Date.now()+min*6e4;
 m.innerHTML=`<div class="bar"><b>${name}</b><span class="time" id="tm"></span><button class="sec" id="x">Wyjdź</button></div><div id="res"></div>`+L.map((q,n)=>`<section class="q" id="q${q.i}"><p><b>${n+1}.</b><span>${q.q}</span></p>${q.a.map((a,j)=>`<label><input type="radio" name="n${q.i}" value="${j}"><span class="opt">(${"abcd"[j]})</span><span>${a}</span></label>`).join("")}</section>`).join("")+`<div class="row"><button class="pri" id="go">Sprawdź</button></div><p class="mut" id="msg" role="status"></p>`;
 m.querySelector("#x").onclick=home;const tm=m.querySelector("#tm");
 if(min){const f=()=>{const s=Math.round((end-Date.now())/1e3),a=Math.abs(s);tm.textContent=(s<0?"po czasie ":"")+Math.floor(a/60)+":"+String(a%60).padStart(2,"0");tm.classList.toggle("late",s<0)};f();tick=setInterval(f,1e3)}
@@ -54,7 +55,7 @@ clearInterval(tick);let sc=0;const by={};
 L.forEach(q=>{const el=m.querySelector("#q"+q.i),c=el.querySelector(":checked"),v=c?+c.value:-1,good=v===q.k;sc+=good;if(!good)by[q.l]=(by[q.l]||0)+1;
 S.wrong=S.wrong.filter(i=>i!==q.i);if(!good)S.wrong.push(q.i);el.classList.add("done");el.querySelectorAll("label").forEach((l,j)=>{l.firstChild.disabled=true;if(j===q.k)l.classList.add("good");else if(j===v)l.classList.add("bad")});
 el.insertAdjacentHTML("beforeend",`<div class="ex"><em>Wyjaśnienie.</em>${q.e}<span class="src mut">Wykład ${q.l}, strona ${q.s} w PDF. <a href="${form("Błąd w pytaniu",q.p+" ["+q.i+"]")}" target="_blank" rel="noopener">Zgłoś błąd</a></span></div>`)});
-if(key)S.best[key]=Math.max(S.best[key]||0,sc);save();
+if(key){S.best[key]=Math.max(S.best[key]||0,sc);S.last[key]=sc}save();
 const bad=Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([l,n])=>`wykład ${l} (${n})`).join(", ");
 m.querySelector("#res").innerHTML=`<div class="score"><h1>${sc}/${L.length}</h1><p>${bad?"Błędy: "+bad+". Przeczytaj tylko podane strony.":"Wszystko dobrze."}</p></div>`;m.querySelector("#msg").textContent="";
 const g=m.querySelector("#go");g.textContent="Lista testów";g.onclick=home;scrollTo(0,0)};scrollTo(0,0)}
